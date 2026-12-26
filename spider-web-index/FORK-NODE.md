@@ -7,5 +7,6 @@
 - Upstream source (reference only): `jingyaogong/minimind`
 - PR target: this repository's own `master` branch only.
 - Upstream PR: **NOT OPENED**.
+- Upstream license: Apache-2.0, verified from https://github.com/jingyaogong/minimind/blob/master/LICENSE.
 - Scope: documentation-only lineage record; no runtime integration or deployment claim.
 - State at creation: OPEN / UNMERGED.
